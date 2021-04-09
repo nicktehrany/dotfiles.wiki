@@ -1,8 +1,6 @@
-# Usefule commands
+Here are all useful commands that I use or need and tend to forget since it's just too many, a lot of these are custom key mappings so they might not work by default.
 
-gist with all useful commands that I use or need and tend to forget since it's just too many, a lot of these are custom key mappings so they might not work by default.
-
-### Vim
+## Vim
 
 some vim commands
 
@@ -36,7 +34,7 @@ cw # delete next word and enter insert mode
 dip # remove all empty lines after cursor
 ```
 
-### Zathura
+## Zathura
 
 ```bash
 K # Zoom in
@@ -48,7 +46,7 @@ i # invert colors
 D # change page mode (dual/single)
 ```
 
-### Shell Window Tiling
+## Shell Window Tiling
 
 ```bash
 Super + / # go through applications
@@ -66,7 +64,7 @@ Super + s # stacking mode
 Super + g # floating mode
 ```
 
-### Key Remapping
+## Key Remapping
 
 ```bash
 xev # gui to find out the keycode of a key
