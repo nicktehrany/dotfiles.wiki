@@ -21,8 +21,8 @@ gg # jump to top of file
 G # jump to end of file
 ZZ # save and quit
 ZQ # quit
-\tab # switch to next tab in buffer
-\ Shift tab # swithc to previous tab in buffer
+<leader> tab # switch to next tab in buffer
+<leader> Shift tab # switch to previous tab in buffer
 / # search use N and Shift + N to navigate them
 w # goto next word
 b # goto previous word
