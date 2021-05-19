@@ -1,5 +1,3 @@
-# Useful Commands
-
 Some useful commands that I use or need and tend to forget since it's just too many, a lot of these are custom key mappings so they might not work by default. I keep handy commands at the bottom of the list as well.
 
 ## Vim
