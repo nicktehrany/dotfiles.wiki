@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+This wiki mainly is meant for keeping a list of handy commands and shortcuts.
